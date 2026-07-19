@@ -1,0 +1,6 @@
+{
+  "name": "AgriVision AI",
+  "description": "An intelligent farming assistant to detect crop diseases, predict yields, plan irrigation, and analyze soil health.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
